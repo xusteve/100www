@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "100www": {
+      "type": "http",
+      "url": "https://100www.dev/api/mcp",
+      "headers": {
+        "Authorization": "Bearer 100w_live_xxx"
+      }
+    }
+  }
+}
